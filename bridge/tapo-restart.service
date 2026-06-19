@@ -1,0 +1,10 @@
+[Unit]
+Description=Restart Tapo Bridge Services
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/systemctl restart tapo-bridge-serverb
+ExecStart=/usr/bin/systemctl restart tapo-bridge
+
+[Install]
+WantedBy=multi-user.target

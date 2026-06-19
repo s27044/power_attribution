@@ -1,0 +1,17 @@
+[Unit]
+Description=Tapo P115 -> MQTT bridge (plug-B, host=serverb)
+After=network-online.target mosquitto.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/tapo-bridge
+Environment=BRIDGE_ENV_FILE=/opt/tapo-bridge/.env-serverb
+EnvironmentFile=/opt/tapo-bridge/.env-serverb
+ExecStart=/opt/tapo-bridge/venv/bin/python /opt/tapo-bridge/bridge.py
+Restart=always
+RestartSec=5
+User=root
+
+[Install]
+WantedBy=multi-user.target

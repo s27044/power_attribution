@@ -1,0 +1,3 @@
+host,rows,host_cpu,host_mem,host_dio,host_net,rapl,tapo,n_guests,guest_cols
+Server A (pve01),4363,5,4,5 + 2 rate,4 + 2 rate,1,1,3,45
+Server B (serverb),44533,5,4,5 + 2 rate,4 + 2 rate,1,1,10,150

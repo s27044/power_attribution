@@ -1,0 +1,3 @@
+Source,Bucket,host tag for Server A,host tag for Server B
+Telegraf outputs.influxdb_v2,metrics,pve01,serverb
+pvestatd,pve,s27044,pve-soyo

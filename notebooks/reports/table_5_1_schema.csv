@@ -1,0 +1,17 @@
+Bucket,Measurement,Source,Tag keys,Selected field keys
+metrics,cpu,Telegraf inputs.cpu,"cpu, host","usage_user, usage_system, usage_iowait, usage_active, usage_idle"
+metrics,mem,Telegraf inputs.mem,host,"used_percent, available_percent, used, cached"
+metrics,diskio,Telegraf inputs.diskio,"host, name","read_bytes, write_bytes, reads, writes, io_time"
+metrics,net,Telegraf inputs.net,"host, interface","bytes_sent, bytes_recv, packets_sent, packets_recv"
+metrics,system,Telegraf inputs.system,"host, nodename, object, type, vmid","load1, load5, load15, n_cpus, uptime"
+metrics,powerstat_core,Telegraf inputs.intel_powerstat,"core_id, cpu_id, host, package_id","cpu_frequency_mhz, cpu_busy_frequency_mhz, cpu_temperature_celsius, cpu_c0_state_residency_percent, cpu_c1_state_residency_percent, cpu_c6_state_residency_percent"
+metrics,powerstat_package,Telegraf inputs.intel_powerstat,"active_cores, host, package_id",current_power_consumption_watts
+metrics,proxmox,Telegraf inputs.proxmox,"host, node_fqdn, vm_fqdn, vm_name, vm_type","cpuload, mem_used, mem_total, disk_used, disk_used_percentage"
+metrics,tapo_power,MQTT bridge,"device, host, topic","current_power_w, today_energy_wh, month_energy_wh, today_runtime_min, month_runtime_min"
+pve,system,pvestatd,"host, nodename, object, type, vmid","cpu, cpus, mem, maxmem, disk, maxdisk, diskread, diskwrite, netin, netout, uptime"
+pve,cpustat,pvestatd,"host, object","avg1, avg15, avg5, cpu, cpus, ctime, guest, guest_nice, idle, iowait, irq, nice, softirq, steal, sum, system, total, used, user, wait"
+pve,blockstat,pvestatd,"host, instance, nodename, object, vmid","bavail, bfree, blocks, failed_flush_operations, failed_rd_operations, failed_unmap_operations, failed_wr_operations, failed_zone_append_operations, favail, ffree, files, flush_operations, flush_total_time_ns, fper, fused, idle_time_ns, invalid_flush_operations, invalid_rd_operations, invalid_unmap_operations, invalid_wr_operations, invalid_zone_append_operations, per, rd_bytes, rd_merged, rd_operations, rd_total_time_ns, su_bavail, su_blocks, su_favail, su_files, unmap_bytes, unmap_merged, unmap_operations, unmap_total_time_ns, used, user_bavail, user_blocks, user_favail, user_files, user_fused, user_used, wr_bytes, wr_highest_offset, wr_merged, wr_operations, wr_total_time_ns, zone_append_bytes, zone_append_merged, zone_append_operations, zone_append_total_time_ns"
+pve,nics,pvestatd,"host, instance, nodename, object, vmid","netin, netout, receive, transmit, type"
+pve,memory,pvestatd,"host, object","arcmax, arcmin, arcsize, memavailable, memfree, memshared, memtotal, memused, swapfree, swaptotal, swapused"
+pve,ballooninfo,pvestatd,"host, nodename, object, vmid","actual, free_mem, last_update, major_page_faults, max_mem, mem_swapped_in, mem_swapped_out, minor_page_faults, total_mem"
+pve,proxmox-support,pvestatd,"host, nodename, object, vmid",pbs-library-version
